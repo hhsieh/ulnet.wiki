@@ -1,1 +1,1 @@
-Please contact me with any question hhsiehster@gmail.com
+Developer's email: hhsiehster@gmail.com
