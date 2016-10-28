@@ -1,1 +1,1 @@
-Feel free to contact the developer. Email: hhsiehster@gmail.com
+Feel free to contact the developer. Email address: hhsiehster@gmail.com
