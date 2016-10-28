@@ -1,5 +1,3 @@
-# Welcome to the ulnet wiki!
-
 ## Generate networks within a polygon plot
 Two functions, `recnet` and `recnet_exp`, are available to generate networks within a polygon plot. 
 
