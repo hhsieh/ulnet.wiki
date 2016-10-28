@@ -1,2 +1,0 @@
-Welcome to the ulnet wiki!
-Two functions are available to generate networks within a polygon plot. The two functions are **recnet** and **recnet_exp**. **recnet** generates a network based on user-defined threshold distance _d_. That is, if the distance between two nodes are smaller than _d_, there is a link between the two nodes. Otherwise, there is no link. To use **recnet** to generate a network, the user needs to specify the threshold distance _d_ and the x, y coordinates of the polygon plot. Four values need to be given: _xmin_, _xmax_, _ymin_ and _ymax_.  
