@@ -1,3 +1,5 @@
+##This tutorial is under construction
+
 Generate the x, y coordinates of 100 nodes    
   
     set.seed(5)
